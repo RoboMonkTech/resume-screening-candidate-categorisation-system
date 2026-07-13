@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Screening and Candidate Categorisation System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Resume Screening and Candidate Categorisation System</h1>
+
+    <form action="/predict" method="POST">
+
+        <label>Candidate Name</label>
+
+        <input
+            type="text"
+            name="candidate_name"
+            placeholder="Enter Candidate Name"
+            required
+        >
+
+        <label>Resume Text</label>
+
+        <textarea
+            name="resume_text"
+            rows="15"
+            placeholder="Paste Resume Here..."
+            required
+        ></textarea>
+
+        <button type="submit">
+
+            Predict Category
+
+        </button>
+
+    </form>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

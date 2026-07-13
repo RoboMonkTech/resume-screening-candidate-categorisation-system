@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Prediction Result</h1>
+
+    <div class="result-box">
+
+        <h2>Candidate Name</h2>
+
+        <p>{{ candidate_name }}</p>
+
+        <h2>Predicted Category</h2>
+
+        <p class="prediction">{{ prediction }}</p>
+
+        <h2>Confidence</h2>
+
+        <p>{{ confidence }}</p>
+
+        <h2>Recommendation</h2>
+
+        <ul>
+
+            {% for item in recommendation %}
+
+            <li>{{ item }}</li>
+
+            {% endfor %}
+
+        </ul>
+
+        <a href="/">
+
+            <button>
+
+                Predict Another Resume
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
